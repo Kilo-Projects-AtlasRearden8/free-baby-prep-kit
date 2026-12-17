@@ -4,6 +4,10 @@ A free, fillable, printable kit for expecting parents — no account, no subscri
 
 Created by **Asdale Dynamics, LLC** (Dylan Asdale, registered nurse turned AI author and founder). Plain English, step by step, never condescending.
 
+## Who this is for
+
+Expecting parents, especially first-time parents and budget-conscious families who don't want to pay for subscription baby apps or rely on memory. Everything works on your own computer, so there's nothing to sign up for and no personal data to share.
+
 ## What's inside
 
 | Kit | What it helps with | Files |
@@ -12,6 +16,8 @@ Created by **Asdale Dynamics, LLC** (Dylan Asdale, registered nurse turned AI au
 | Newborn Care Log | Feedings, diapers, sleep, and pediatrician notes after baby arrives | [newborn-care.md](newborn-care.md) · [newborn-care.html](newborn-care.html) |
 | Parental-Leave Paperwork Tracker | Leave forms, birth certificate, Social Security card, insurance enrollment | [parental-leave.md](parental-leave.md) · [parental-leave.html](parental-leave.html) |
 | Baby Budget Worksheet | One-time costs, monthly spending, and savings for year one | [baby-budget.md](baby-budget.md) · [baby-budget.html](baby-budget.html) |
+
+Each guide links to the others, so you can move between kits as your needs change.
 
 ## Usage
 

@@ -48,9 +48,11 @@ Checks performed:
 - All 8 kit files exist (4 Markdown + 4 HTML)
 - Every HTML file has DOCTYPE, `<html>`, `<head>`, `<body>`, fillable controls, `@media print` styles, Asdale Dynamics, LLC credit, and no placeholder/stub content (TODO, lorem, stub, etc.)
 - Every Markdown guide has 600+ words and links locally to the other kits
-- Combined Markdown word count is 3000+
+- Combined Markdown word count is 3000+ (4 kit guides = 3006 words)
 - README has a Usage section with copy-paste commands and Asdale Dynamics, LLC credit
 - LICENSE is MIT with the exact copyright line `Copyright (c) 2026 Asdale Dynamics, LLC`
+- No secrets, API keys, or personal data in any file
+- No `.github/workflows` directory present
 
 ## Known gaps
 
