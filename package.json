@@ -1,0 +1,23 @@
+{
+  "name": "free-baby-prep-kit",
+  "version": "1.0.0",
+  "description": "Free fillable, printable Markdown + HTML kit for expecting parents: hospital-bag checklist, newborn care log, parental-leave paperwork tracker, and baby budget worksheet. No account needed. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "file:///workspace/kilo-lab/free-baby-prep-kit"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "hospital-bag.md",
+    "newborn-care.md",
+    "parental-leave.md",
+    "baby-budget.md",
+    "hospital-bag.html",
+    "newborn-care.html",
+    "parental-leave.html",
+    "baby-budget.html"
+  ]
+}

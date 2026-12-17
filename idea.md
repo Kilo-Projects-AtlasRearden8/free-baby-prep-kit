@@ -1,0 +1,6 @@
+Problem: Expecting parents need to track what to pack for the hospital, newborn care (feedings, diapers, sleep), parental-leave paperwork, and baby spending, but most tools are paid apps or rely on memory. Real example: a first-time mom in Indiana forgets her insurance card and the baby's going-home outfit because she has no checklist when labor starts at 2 a.m.
+Who: Expecting parents, especially first-time parents and budget-conscious families who cannot afford subscription baby apps.
+Today: They cope with paid tracking apps (monthly fees, required accounts, data privacy concerns), scattered phone notes, or memory, which leads to forgotten hospital items, missed leave paperwork deadlines, and untracked baby expenses.
+Alternatives: 1) Huckleberry/Glow Baby style apps - require accounts, push subscriptions, and store family data in the cloud. 2) Etsy/Pinterest printable checklists - usually cost money, are not fillable digitally, and are cluttered with ads or watermarks.
+Why this wins: A free, fillable, printable Markdown + HTML kit needing no account, no subscription, and no internet after download. It is local-first, beginner-friendly, and carries the Asdale Dynamics, LLC brand that Dylan Asdale's readers already trust for plain-English, step-by-step guides.
+VERDICT: BUILD
